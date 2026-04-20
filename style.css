@@ -14,11 +14,31 @@ header{
     padding: 24px 0;
     text-align: center;
 }
-header a{
+ header a{
     text-decoration: none;
-    color: inherit;
+     color: inherit;
 }
 header h1{
     font-size: 40px;
     margin: 0%;
+}
+h2{color:blue;}
+nav{
+    background-color: #343a40;
+    text-align: center;
+    padding: 12;
+
+}
+nav a { 
+     text-decoration: none;
+     color:white;
+     margin:0 20px;
+     font-weight: 600;
+     font-size: 18px;
+     letter-spacing: 0.5px;
+
+}
+nav a:hover{
+     color:#ff6347;
+     text-decoration: underline;
 }
