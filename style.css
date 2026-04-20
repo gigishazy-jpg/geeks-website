@@ -7,6 +7,7 @@ body{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 
 }
+/* box shadow makes the header appear raised */
 header{
     background-color: #4caf50;
     color: white;
@@ -22,7 +23,6 @@ header h1{
     font-size: 40px;
     margin: 0%;
 }
-h2{color:blue;}
 nav{
     background-color: #343a40;
     text-align: center;
@@ -38,7 +38,64 @@ nav a {
      letter-spacing: 0.5px;
 
 }
+/* hover is used if you click on it changes the color of the original text */
 nav a:hover{
      color:#ff6347;
      text-decoration: underline;
+
+}
+/* border radius gives you the curves */
+/* margin starts with top ,bottom then left and right */
+/* padding is the space inside the element */
+/* box shadow makes the section boxes more curved and have shadow and in rgba start eith 0 for red eg how much red do you want and alpha is for transparancy */
+section{ 
+    background-color: #ffffff;
+    border-radius: 8px;
+    margin:20px auto;
+    max-width: 900px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 24px;
+    transition: box-shadow 0.3s ease;
+}
+/* transition makes the shadow change smoothly also helps hover effect appear */
+section:hover{ 
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15); 
+}
+section h2{ 
+    color:#007bff;
+    font-size: 28px;
+    margin-bottom:14px;
+}
+/* border collapse makes sure the data cells have  their own borders */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 14px;
+
+
+}
+table th, table td{
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+table th{
+    background-color: #f1f1f1;
+    color: #333;
+    font-weight: 600;
+}
+table tr:nth-child(even){
+    background-color: #f9f9f9;
+}
+ul{ 
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+ul li{
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+ul li strong{
+    color: #007bff;
 }
