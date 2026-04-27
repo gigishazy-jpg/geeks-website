@@ -29,15 +29,7 @@ nav{
     padding: 12;
 
 }
-nav a { 
-     text-decoration: none;
-     color:white;
-     margin:0 20px;
-     font-weight: 600;
-     font-size: 18px;
-     letter-spacing: 0.5px;
 
-}
 /* hover is used if you click on it changes the color of the original text */
 nav a:hover{
      color:#ff6347;
@@ -66,6 +58,8 @@ section h2{
     font-size: 28px;
     margin-bottom:14px;
 }
+
+
 /* border collapse makes sure the data cells have  their own borders */
 table{
     width: 100%;
